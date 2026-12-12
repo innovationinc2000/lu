@@ -103,3 +103,40 @@ HSBC is listed on the London, Hong Kong, New York, and Bermuda stock exchanges.
 To view our social media terms and conditions please visit the following webpage: https://www.hsbc.com/terms-and-conditions",https://lu.linkedin.com/jobs/view/legal-counsel-at-hsbc-4500289452,2027-03-12,"110 000,00 €
  -
  140 000,00 €"
+Database Administrator (DBA),Full-time,Master's Degree,3 - 5 Years,"Luxembourg, Luxembourg",Financial Services,2026-11-20,2027-03-12,"About Paytm Europe Merchants deserve better from their payments provider: fairer pricing, faster settlement, easier tools, andsupport from a partner that understands their business. Paytm Europe Payments S. A. is a CSSF-authorised Payment Institution in Luxembourg, backed by One 97 Communications Limited, one of India's largest fintech groups, with the ambition of transforming how SMEsacross Europe accept and manage payments. Following its launch in Luxembourg, the business will expandinto other major European markets. We are building the team and organisation from the ground up, creating an opportunity for people who wantto take ownership and help shape how we work. Role Purpose The Database Administrator (DBA) will ensure the availability, performance, integrity and security of Paytm Europe's database platforms as we launch and grow our European payments business. Working closely with Engineering, SRE, Security and Paytm group teams, you will design and maintainresilient database architectures, enforce data integrity and access controls, optimize performance, andensure databases meet customer and regulatory expectations in a regulated payments environment. This is a hands-on role: you will operate and improve production databases, not only advise on them. Key Responsibilities Database Design & Performance.
+• Design, implement and maintain database schemas, structures and configurations to support applicationand business requirements.
+• Monitor and tune database performance, including query optimisation, indexing and resourceutilisation.
+• Review and advise on data models, schema changes and query design with engineering teams.
+• Support capacity planning and scaling of database infrastructure. Backup, Recovery & High Availability
+• Design and maintain backup, restore and disaster recovery procedures for all production databases.
+• Implement and maintain high-availability, replication and failover configurations.
+• Participate in disaster recovery and resilience testing, and maintain evidence of successful recovery.
+• Maintain runbooks and operational documentation for database recovery scenarios. Security, Access & Compliance
+• Manage database user access, roles and permissions in line with least-privilege andsegregation-of-duties principles.
+• Implement and maintain database encryption, masking and other data-protection controls.
+• Support audits, regulatory reviews and evidence requests related to data security and retention forregulations such as PCI-DSS, DORA, GDPR, CSSF guidelines.
+• Ensure database configurations align with information security and data protection policies. Operations, Monitoring & Automation
+• Monitor database health, alerts and capacity, and respond to incidents affecting database availability orperformance.
+• Automate routine database administration tasks, including patching, provisioning, backups andhousekeeping.
+• Support deployments, migrations and release activities involving database changes.
+• Maintain patching, versioning and lifecycle management across database platforms.
+• On-call support for production incidents Ideal Background You will ideally have DBA or database engineering experience in a payments, banking, fintech or otherregulated technology environment, combining strong database administration skills with a track record ofreliable operations and a bias toward automation. Essential Experience
+• Approximately 4–6 years of experience as a Database Administrator or in a similar database engineeringrole.
+• Strong hands-on experience with relational databases such as Postgre SQL, AWS Aurora, My SQL or Oracle.
+• Experience with database backup, recovery, replication and high-availability configurations.
+• Good understanding of database security, access control and encryption practices.
+• Experience with performance tuning, query optimisation and capacity planning.
+• Working knowledge of cloud-hosted databases, preferably AWS (RDS/Aurora).
+• Scripting skills in Python, Shell or similar for automation.
+• Excellent English. Highly Desirable
+• Experience with No SQL databases such as Mongo DB, Cassandra, Dynamo DB or Redis.
+• Experience in banking, payments, fintech or another regulated environment.
+• Familiarity with Infrastructure as Code and CI/CD for database change management.
+• Experience supporting technology audits, security assessments or regulatory requirements.
+• Relevant database certifications (e. g., AWS, Postgre SQL, Oracle) are an advantage. Personal Attributes Detail-oriented and methodical, with a strong sense of ownership over data integrity and availability. Comfortable working under audit and regulatory scrutiny, collaborative with SRE, Engineering and Security, and focused on reducing manual toil through automation. Measures of Success (First 12 Months)
+• Reliable, well-documented backup and recovery coverage for all production databases.
+• Completed DR/failover test evidence for in-scope database systems.
+• Improved query performance and reduced incident rate linked to database issues.
+• Clear access control and audit evidence for database systems.
+• Meaningful automation of routine database administration tasks.
+• Credible support to audits and compliance evidence requests. Why This Role Matters Reliable, secure databases are the backbone of Paytm Europe's payments platform. This DBA role protectsdata integrity and availability, supports regulatory compliance, and enables safe, confident scaling as welaunch in Luxembourg and expand across Europe.",https://www.paytm.com/careers,https://in.linkedin.com/company/paytm,Paytm,https://media.licdn.com/dms/image/v2/D560BAQFk1pEHVpJxRQ/company-logo_200_200/B56ZxM_LMOJgAM-/0/1770818156480/paytm_logo?e=2147483647&v=beta&t=oKleZbIRp8xSK5kyx8Hc8KnMX5LZ25ID8IGVC40DpdE,Financial Services,,Public Company,https://www.paytm.com,"Noida, Uttar Pradesh","India’s leading AI first payments and financial distribution platform for consumers, merchants and enterprises. PaytmKaro ❤️",https://lu.linkedin.com/jobs/view/database-administrator-dba-at-paytm-4501322438,2027-03-12,
